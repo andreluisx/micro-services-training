@@ -3,9 +3,9 @@ spring:
     name: exchange-service
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/project
-    username: andre
-    password: 123456
+    url: jdbc:postgresql://localhost:5432/${EXCHANGE_DB}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
 
   jpa:
     hibernate:

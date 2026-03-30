@@ -3,9 +3,9 @@ spring:
     name: book-service
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/boocks_db
-    username: andre
-    password: 123456
+    url: jdbc:postgresql://localhost:5432/{BOOKS_DB}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
     jpa:
       hibernate:
         ddl-auto: update
