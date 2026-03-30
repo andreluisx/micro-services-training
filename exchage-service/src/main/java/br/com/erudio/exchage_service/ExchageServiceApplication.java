@@ -1,0 +1,13 @@
+package br.com.erudio.exchage_service;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ExchageServiceApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ExchageServiceApplication.class, args);
+	}
+
+}
